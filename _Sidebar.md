@@ -1,0 +1,12 @@
+- [Home](Home.md)
+- Commands
+  - [Draft](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Command#draft-command)
+  - [Set Code](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Command#set-code-command)
+  - [Deck Sim](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Command#deck-sim-command)
+  - [Tunnel Status](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Command#tunnel-status-command)
+  - [Color Text](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Command#color-text-command)
+  - [Guess the Card](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Command#guess-the-card-command)
+  - [Retry](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Command#retry-command)
+- Searching
+  - [Set Code](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Searching#set-code)
+  - [Modifier](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Searching#modifier)
