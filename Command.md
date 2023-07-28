@@ -14,7 +14,7 @@ Draft a deck from opening Pack
 # Set Code Command
 Show the set code that you can use to search.
 
-More info for set code and modifier
+More info for [set code](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Searching#set-code) and [modifier](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Searching#modifier)
 
 # Deck Sim Command
 Simulate deck draw for whatever reason
