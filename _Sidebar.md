@@ -1,1 +1,11 @@
-Commands
+- Commands
+  - [Draft](draft.md)
+  - [Set Code](setCodeCommand.md)
+  - [Deck Sim](deckSim.md)
+  - [Tunnel Status](tunnelStatus.md)
+  - [Color Text](colorText.md)
+  - [Guess the Card](guessTheCard.md)
+  - [Retry ](retry.md)
+- [Set Code](setCode.md)
+- [Modifier](modifier.md)
+- [Query](query.md)
