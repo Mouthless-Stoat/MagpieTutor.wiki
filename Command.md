@@ -1,5 +1,5 @@
 # Draft Command
-Draft a deck from opening Pack
+Draft a deck by opening pack
 
 ## Argument
 - `set`: Which set you want to draft from (You cannot choose multiple set)

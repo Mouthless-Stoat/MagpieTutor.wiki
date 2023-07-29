@@ -21,20 +21,20 @@ Ex:
 # Set Code
 Current set code available to use:
 
-- .: Search for card in the latest [IMF Comp](https://github.com/107zxz/inscr-onln-ruleset/blob/main/eternal.json) ruleset
-- e: Search for card in the latest [IMF Eternal](https://github.com/107zxz/inscr-onln-ruleset/blob/main/eternal.json) ruleset
-- v: Search for card in the latest [IMF Vanilla](https://github.com/107zxz/inscr-onln-ruleset/blob/main/vanilla.json) ruleset
-- g: Search for card in the latest [Mr.Egg Goofy](https://github.com/senor-huevo/Mr.Egg-s-Goofy/blob/main/Mr.Egg's%20Goofy.json) ruleset
-- a: Search for card in the latest Augmented version on the [spreadsheet](https://docs.google.com/spreadsheets/d/1tvTXSsFDK5xAVALQPdDPJOitBufJE6UB_MN4q5nbLXk/edit#gid=0)
-- r: Search for card in the latest [Redux version](https://github.com/UwUMacaroniTime/inscr_onln_redux)
-- m: Search Magic the Gathering Card
+- `.`: Search for card in the latest [IMF Comp](https://github.com/107zxz/inscr-onln-ruleset/blob/main/eternal.json) ruleset
+- `e`: Search for card in the latest [IMF Eternal](https://github.com/107zxz/inscr-onln-ruleset/blob/main/eternal.json) ruleset
+- `v`: Search for card in the latest [IMF Vanilla](https://github.com/107zxz/inscr-onln-ruleset/blob/main/vanilla.json) ruleset
+- `g`: Search for card in the latest [Mr.Egg Goofy](https://github.com/senor-huevo/Mr.Egg-s-Goofy/blob/main/Mr.Egg's%20Goofy.json) ruleset
+- `a`: Search for card in the latest Augmented version on the [spreadsheet](https://docs.google.com/spreadsheets/d/1tvTXSsFDK5xAVALQPdDPJOitBufJE6UB_MN4q5nbLXk/edit#gid=0)
+- `r`: Search for card in the latest [Redux version](https://github.com/UwUMacaroniTime/inscr_onln_redux)
+- `m`: Search Magic the Gathering Card
 
 # Modifier Code
 You can add modifier code in front of your set code to change how the search work and the search output
 
-o: Some card are modified this will change it to the un-alter version.
-c: Remove sigil description among other thing to save space.
-p: Remove the portrait attachment, will make searching way faster (90-99% latency reduction)
-s: Search for sigils instead of card
-`: Skip this search
-q: Search for cards using Scryfall like syntax. More info [here](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Query)
+- `o`: Some card are modified this will change it to the un-alter version.
+- `c`: Remove sigil description among other thing to save space.
+- `p`: Remove the portrait attachment, will make searching way faster (**90-99% latency reduction**)
+- `s`: Search for sigils instead of card
+- `\``: Skip this search
+- `q`: Search for cards using Scryfall like syntax. More info [here](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Query)
