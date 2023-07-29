@@ -36,5 +36,5 @@ You can add modifier code in front of your set code to change how the search wor
 - `c`: Remove sigil description among other thing to save space.
 - `p`: Remove the portrait attachment, will make searching way faster (**90-99% latency reduction**)
 - `s`: Search for sigils instead of card
-- `\``: Skip this search
+- `` ` ``: Skip this search
 - `q`: Search for cards using Scryfall like syntax. More info [here](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Query)
