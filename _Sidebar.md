@@ -10,3 +10,4 @@
 - [Searching](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Searching)
   - [Set Code](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Searching#set-code)
   - [Modifier](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Searching#modifier)
+- [Query](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Query)

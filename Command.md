@@ -12,9 +12,9 @@ Draft a deck from opening Pack
 - When you can no longer obtain a rarity or run out of card in a rarity it will turn into a lower rarity (rare > uncommon, etc.)
 
 # Set Code Command
-Show the set code that you can use to search.
+Show the set code and modifier code that you can use to search.
 
-More info for [set code](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Searching#set-code) and [modifier](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Searching#modifier)
+More info about [set code](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Searching#set-code) and [modifier code](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Searching#modifier-code)
 
 # Deck Sim Command
 Simulate deck draw for whatever reason
