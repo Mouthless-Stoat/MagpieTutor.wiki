@@ -103,3 +103,11 @@ Magpie will look at a message again in case you edit or mess up.
 
 ## Argument
 - `id`: Id of the message can access by using Developer mode and click `Copy ID` on message.
+
+# Poll
+Start a poll with a time limit.
+
+## Argument
+- `question`: The poll question.
+- `option`: The poll option separate by commas.
+- `time`: How long should the poll run for
