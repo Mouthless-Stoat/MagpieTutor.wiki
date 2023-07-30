@@ -71,11 +71,11 @@ Send part of a card and you can guess it
 ### Argument
 - `set`: The set where magpie pull the card from
 - `difficulty`: Optional if you already choose `size`. The size of each difficulty is as follow:
-  - `Easy`: 20x20
-  - `Normal`: 15x15
-  - `Hard`: 10x10
-  - `VERY FUCKING HARD`: 5x5
-- `size`: Optional if you already choose `difficulty`. The size of the crop region.
+  - `Easy`: 50%
+  - `Normal`: 35%
+  - `Hard`: 25%
+  - `VERY FUCKING HARD`: 12%
+- `size`: Optional if you already choose `difficulty`. The percentage of the portrait for the crop region.
 
 ### Note
 If both `difficulty` and `size` are selected `difficulty` will overwrite the `size`.
@@ -90,7 +90,7 @@ Send the card scramble
   - `Normal`: 15 pieces (5 cols and 3 rows)
   - `Hard`: 35 pieces (7 cols and 5 rows)
   - `Very Hard`: 63 pieces (9 cols and 7 rows)
-  - `IMPOSSIBLE`: 1148 pieces (scamble every pixle)
+  - `IMPOSSIBLE`: 1148 pieces (scramble every pixel)
 - `size`: Optional if you already choose `difficulty`. The cols and rows you want. Cols go first then rows follow with a comma in between
 
 ### Note
