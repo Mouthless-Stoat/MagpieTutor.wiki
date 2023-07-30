@@ -23,13 +23,17 @@ All about the query syntax. Keyword list and their uses can be found here.
 - [Resource Cost](#resource-cost)
 - [Converted Resource Cost](#converted-resource-cost)
 - [Resource Type](#resource-type)
+  - [Possible Value](#possible-value)
 - [Temple](#temple)
+  - [Possible Value](#possible-value-1)
 - [Tribe](#tribe)
 - [Trait](#trait)
 - [Rarity](#rarity)
+  - [Possible Value](#possible-value-2)
 - [Health](#health)
 - [Power](#power)
 - [Mox Color](#mox-color)
+  - [Possible Value](#possible-value-3)
 - [Nicknames](#nicknames)
 
 
@@ -90,6 +94,14 @@ Ex:
 - `q[[rt:blood]]`: Cards that cost `blood`.
 - `q[[rt:o]]`: Cards that cost `bone`.
 
+### Possible Value
+Full list of possible value:
+- `blood`, `b`: Blood cost
+- `bone`, `u`: Bone cost
+- `energy`, `e`: Energy cost
+- `mox`, `m`: Mox cost
+- `shattered`, `s`: Shattered cost
+  
 ## Temple
 **keyword**: `t` or `temple`
 
@@ -100,6 +112,13 @@ Possible temple: all scrybe name (`beast`, `undead`, etc.) and all short version
 Ex:
 - `q[[t:beast]]`: Cards that is part of the `Beast` temple.
 - `q[[t:m]]`: Cards that is part of the `Magick` temple.
+
+### Possible Value
+Full list of possible value:
+- `beast`, `b`: Beast temple
+- `undead`, `u`: Undead temple
+- `technology`, `tech`, `t`: Technology temple
+- `magick`, `m`: Magick temple
 
 ## Tribe
 **keyword**: `tb` or `tribe`
@@ -128,6 +147,14 @@ Possible rarity: Possible value: base game rarity
 Ex:
 - `q[[r:c]]`: Cards with common rarity
 - `q[[r:uncommon]]`: Cards with uncommon rarity
+
+### Possible Value
+Full list of possible value:
+- `common`, `c`: Common rarity
+- `uncommon`, `u`: Uncommon rarity
+- `rare`, `r`: Rare rarity
+- `talk`, `t`: Talking rarity
+- `side`, `s`: Side Deck rarity
 
 ## Health
 **keyword**: `h` or `health`
@@ -158,6 +185,13 @@ Ex:
 - `q[[c:green]]`: Cards that is `green` or cost the green mox (`Emerald`)
 - `q[[c:ruby]]`: Cards that is `orange` or cost the orange mox (`Ruby`)
 - `q[[c:s]]`: Cards that is `blue` or cost the orange mox (`Sapphire`)
+
+### Possible Value
+Full list of possible value:
+- `green`, `emerald`, `g`, `e`: Green/Emerald mox color
+- `orange`, `ruby`, `o`, `r`: Orange/Ruby mox color
+- `blue`, `sapphire`, `b`, `s`: Blue/Sapphire mox color
+- `colorless`, `prism`, `c`, `p`: Colorless/Prism mox color
 
 ## Nicknames
 **keyword**: `is`
