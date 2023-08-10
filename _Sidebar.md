@@ -12,3 +12,4 @@
   - [Modifier](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Searching#modifier)
 - [Query](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Query)
   - [Query Syntax](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Query#syntax)
+- [Changelog](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Changelog)
