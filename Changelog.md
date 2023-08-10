@@ -1,6 +1,6 @@
 # Current changelog (v1.2)
 
-# New Features:
+## New Features:
 - Converted resource cost for query
 - Draft for Mr.egg format
 - Poll Command
@@ -9,18 +9,17 @@
 - Added `deck-analysis` command
 - Magic support for `guess-the-card`
 
-# Changes:
+## Changes:
 - Comp set Code is now `.`
 - `tech` can be use as temple
 
-# Bug fixes:
+## Bug fixes:
 - Numberic expression in query didn't actually work
 - Orlu missing description
 - Value with space in query didn't actually work
-- 
 
-# Detail
-## New Query keyword
+## Detail
+### New Query keyword
 - Converted resource cost: `convertedresourcecost` or `crc` search for converted resource cost [more info](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Query#converted-resource-cost)
 
 # Previous Changelog
