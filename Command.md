@@ -1,3 +1,27 @@
+- [Draft Command](#draft-command)
+  - [Argument](#argument)
+  - [Note](#note)
+- [Set Code Command](#set-code-command)
+- [Deck Sim Command](#deck-sim-command)
+  - [Argument](#argument-1)
+  - [Note](#note-1)
+- [Tunnel Status Command](#tunnel-status-command)
+  - [Note](#note-2)
+- [Color Text Command](#color-text-command)
+  - [Color Tag](#color-tag)
+  - [Note](#note-3)
+- [Guess the Card Command](#guess-the-card-command)
+  - [Normal](#normal)
+    - [Argument](#argument-2)
+    - [Note](#note-4)
+  - [Scramble](#scramble)
+    - [Argument](#argument-3)
+    - [Note](#note-5)
+- [Retry Command](#retry-command)
+  - [Argument](#argument-4)
+- [Poll](#poll)
+  - [Argument](#argument-5)
+
 # Draft Command
 Draft a deck by opening pack
 
