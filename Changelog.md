@@ -8,6 +8,7 @@
 - Added `default-code` command
 - Added `deck-analysis` command
 - Magic support for `guess-the-card`
+- Json set code
 
 ## Changes:
 - Comp set Code is now `.`
@@ -19,6 +20,10 @@
 - Value with space in query didn't actually work
 
 ## Detail
+
+### Json set code
+New set code `j` to request the internal card json
+
 ### New Query keyword
 - Converted resource cost: `convertedresourcecost` or `crc` search for converted resource cost [more info](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Query#converted-resource-cost)
 
@@ -35,7 +40,7 @@
 - Resource type for query
 - Compact mode for query
 - New nickname removal for query
-- </query-info:1134158050387824661> command
+- `query-info` command
 - Augmented Draft
 - 
 ### Changes:

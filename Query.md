@@ -9,9 +9,9 @@ To add a keyword to the search query, you need to input the following format: `[
 Ex:
 - `sigil:airborne` will add a `sigil` keyword with value `airborne` into the search query. Full command `q[[sigil:airborne]]`. `sigil` is the keyword and `airborne` is the keyword value
 - `health:5 power:<7` will add a `health` keyword with value `5` and a `power` keyword with value `<7` into the search query. Full command `q[[health:5 power:<7]]`
-- `sigil:"Touch of Death"` and `sigil:"touch of death"` do the same thing adding, a `sigil` keyword with value `touch of death`. Full command `q[[sigil:"touch of death"]]`. `sigil` is the keyword and `touch of death` is the keyword value. `touch of death` is in double quote (`"`) because it have multiple word and contain space. Always add double quote if you are unsure if you should or not.
+- `sigil:"Touch of Death"` and `sigil:"touch of death"` do the same thing adding. Full command `q[[sigil:"touch of death"]]`. `sigil` is the keyword and `touch of death` is the keyword value. `touch of death` is in double quote (`"`) because it have multiple word and contain space. Always add double quote if you are unsure if you should or not.
 
-A list of all available keywords can be found [here](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Query#Syntax)
+A list of all available keywords can be found [here](https://github.com/Mouthless-Stoat/MagpieTutor/wiki/Query#Syntax). If you are still confuse take a look at [scryfall syntax guide](https://scryfall.com/docs/syntax) as query syntax and function identical to it.
 
 <!-- omit in toc -->
 # Syntax 
