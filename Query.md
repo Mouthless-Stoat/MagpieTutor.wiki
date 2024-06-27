@@ -4,7 +4,7 @@ Query provide a [Scryfall](https://scryfall.com) like search syntax for Inscrypt
 # How to Use
 Instead of the card name you will have to put in the search query like how you would in Scryfall search box.
 
-To add a keyword to the search query, you need to input the following format: `[keyword]:[value]` or `[keyword]:"[value with multiple words]"`. The casing does not matter
+To add a keyword to the search query, you need to input the following format: `[keyword]:[value]` (no space between them) or `[keyword]:"[value with multiple words]"`. The casing does not matter
 
 Ex:
 - `sigil:airborne` will add a `sigil` keyword with value `airborne` into the search query. Full command `q[[sigil:airborne]]`. `sigil` is the keyword and `airborne` is the keyword value
