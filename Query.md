@@ -43,7 +43,7 @@ All about the query syntax. Keyword list and their uses can be found here.
 Filter to include a specific sigil.
 
 Ex:
-- `q[[s:airborne]]`: Card with the `Airborne`
+- `q[[s:airborne]]`: Card with `Airborne`
 - `q[[s:"touch of death" s:sentry]]`: Card with `Touch of Death` and `Sentry`
 
 ## Sigil Effect
